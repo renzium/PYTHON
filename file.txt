@@ -1,0 +1,6 @@
+OOP Principles
+https://www.geeksforgeeks.org/python/python-oops-concepts
+In-depth understanding of MRO
+https://www.python.org/download/releases/2.3/mro/
+OOP Principles/ Classes and objects
+https://realpython.com/python3-object-oriented-programming/

@@ -1,6 +1,6 @@
 # dic = {key:value for key, value in <sequence> if <conndition>}
 
-print("Using range(): ",usingrange)
+print("Using range(): ,usingrange")
 
 # Lists
 months = ["Jan", "Feb", "Mar", "Apr", "May", "June", "July", "Aug", "Sept", "Oct", "Nov", "Dec"]
